@@ -300,5 +300,10 @@ namespace EditorCodeC
             biênDịchToolStripMenuItem_Click(sender, e);
             thựcThiToolStripMenuItem_Click(sender, e);
         }
+
+        private void thoátToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

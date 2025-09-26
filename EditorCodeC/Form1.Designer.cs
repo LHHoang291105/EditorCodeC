@@ -87,7 +87,7 @@
             // toolStripSeparator2
             // 
             toolStripSeparator2.Name = "toolStripSeparator2";
-            toolStripSeparator2.Size = new Size(197, 6);
+            toolStripSeparator2.Size = new Size(221, 6);
             // 
             // mởFileToolStripMenuItem
             // 
@@ -118,6 +118,7 @@
             thoátToolStripMenuItem.ShortcutKeyDisplayString = "Alt+F4";
             thoátToolStripMenuItem.Size = new Size(210, 26);
             thoátToolStripMenuItem.Text = "Thoát";
+            thoátToolStripMenuItem.Click += thoátToolStripMenuItem_Click;
             // 
             // biênDịchVàToolStripMenuItem
             // 
@@ -132,7 +133,7 @@
             biênDịchToolStripMenuItem.Name = "biênDịchToolStripMenuItem";
             biênDịchToolStripMenuItem.ShortcutKeyDisplayString = "F6";
             biênDịchToolStripMenuItem.ShortcutKeys = Keys.F6;
-            biênDịchToolStripMenuItem.Size = new Size(224, 26);
+            biênDịchToolStripMenuItem.Size = new Size(177, 26);
             biênDịchToolStripMenuItem.Text = "Biên dịch";
             biênDịchToolStripMenuItem.Click += biênDịchToolStripMenuItem_Click;
             // 
@@ -142,7 +143,7 @@
             thựcThiToolStripMenuItem.Name = "thựcThiToolStripMenuItem";
             thựcThiToolStripMenuItem.ShortcutKeyDisplayString = "F5";
             thựcThiToolStripMenuItem.ShortcutKeys = Keys.F5;
-            thựcThiToolStripMenuItem.Size = new Size(224, 26);
+            thựcThiToolStripMenuItem.Size = new Size(177, 26);
             thựcThiToolStripMenuItem.Text = "Thực thi";
             thựcThiToolStripMenuItem.Click += thựcThiToolStripMenuItem_Click;
             // 
